@@ -7,7 +7,7 @@
 ## Release
 
 * On `main`: create a tag: `git tag -a x.x.x -m "Release version x.x.x"`
-* Push tag: `git push refs/tags/x.x.x`
+* Push tag: `git push upstream refs/tags/x.x.x`
 * Wait for build to succeed
 
 ## After release
