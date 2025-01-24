@@ -7,13 +7,13 @@
 ## Release
 
 1. Create a release branch
-  * If branch exists, and this is a patch release:
-    * `git checkout release/x.x`
-    * `git merge --ff-only main`
-    * push to origin
-  * If this is a new minor or major release:
-    * `git checkout -b release/x.x`
-    * push to origin
+    - If branch exists, and this is a patch release:
+      * `git checkout release/x.x`
+      * `git merge --ff-only main`
+      * push to origin
+    - If this is a new minor or major release:
+      * `git checkout -b release/x.x`
+      * push to origin
 1. On `main`: create a tag: `git tag -a x.x.x -m "Release version x.x.x"`
 1. Push tag: `git push upstream refs/tags/x.x.x`
 1. Wait for build to succeed
