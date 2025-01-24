@@ -20,8 +20,10 @@
 
 ## After release
 
+If new minor release:
+
 1. Check out main branch
-1. Update versions in:
+1. Bump minor version in:
     - antora.yml
     - gradle.properties
 1. Add new line item in CHANGELOG.adoc for next release
