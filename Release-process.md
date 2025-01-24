@@ -17,3 +17,12 @@
 1. On `main`: create a tag: `git tag -a x.x.x -m "Release version x.x.x"`
 1. Push tag: `git push upstream refs/tags/x.x.x`
 1. Wait for build to succeed
+
+## After release
+
+1. Check out main branch
+1. Update versions in:
+    - antora.yml
+    - gradle.properties
+1. Add new line item in CHANGELOG.adoc for next release
+1. Create a commit with message "Start next dev iteration" and submit PR to main
